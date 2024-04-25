@@ -1,3 +1,5 @@
+[MIGRATED]
+
 Preconditions: install, configure and enable ``gpsd`` by
 following [this guide.](https://github.com/5G-MAG/rt-mbms-modem#measurement-recording-and-gps)
 
